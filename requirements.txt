@@ -1,0 +1,22 @@
+# Install inside a virtual environment that can also see the apt packages:
+#   python3 -m venv --system-site-packages .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# apt packages needed as well (see README, step 3):
+#   can-utils python3-can python3-rpi.gpio python3-smbus i2c-tools libgpiod2
+
+python-can>=4.0
+
+# Both nodes
+RPi.GPIO>=0.7.1
+
+# Sensor node (A)
+adafruit-circuitpython-dht>=4.0
+
+# Dashboard node (B)
+rpi-lcd>=0.0.3
+
+# Optional TFT demo (src/tft_hello.py)
+adafruit-blinka
+adafruit-circuitpython-rgb-display
+Pillow
