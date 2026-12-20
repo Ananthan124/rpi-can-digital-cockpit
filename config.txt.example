@@ -1,0 +1,16 @@
+# Lines this project needs in /boot/firmware/config.txt
+# (older Raspberry Pi OS releases: /boot/config.txt)
+# ADD these to your existing file, do not replace the whole file.
+
+# SPI0 for the MCP2515 CAN controller, and I2C for the LCD
+dtparam=spi=on
+dtparam=i2c_arm=on
+
+# MCP2515 on SPI0 chip select 0. Two numbers to check on YOUR module:
+#   oscillator = the frequency printed on the silver crystal (8.000 -> 8000000, 16.000 -> 16000000)
+#   interrupt  = the GPIO number the module's INT pin is wired to
+dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12
+
+# Only if you use the optional TFT on the second SPI bus (src/tft_hello.py).
+# Keep it at 1cs: the 3cs version would grab GPIO17, which the LED / DHT22 use.
+#dtoverlay=spi1-1cs
