@@ -1,0 +1,15 @@
+[Unit]
+Description=CAN digital cockpit - dashboard node (receiver)
+After=multi-user.target
+
+[Service]
+Type=simple
+User=@RUN_USER@
+WorkingDirectory=@REPO_DIR@
+ExecStartPre=+@REPO_DIR@/scripts/setup_can.sh
+ExecStart=@REPO_DIR@/.venv/bin/python -u @REPO_DIR@/src/receiver.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

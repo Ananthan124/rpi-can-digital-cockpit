@@ -1,0 +1,16 @@
+[Unit]
+Description=CAN digital cockpit - sensor node (sender)
+After=multi-user.target
+
+[Service]
+Type=simple
+User=@RUN_USER@
+WorkingDirectory=@REPO_DIR@
+# The "+" runs this one line as root so it can bring can0 up. The program itself runs as @RUN_USER@.
+ExecStartPre=+@REPO_DIR@/scripts/setup_can.sh
+ExecStart=@REPO_DIR@/.venv/bin/python -u @REPO_DIR@/src/sender.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

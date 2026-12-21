@@ -180,7 +180,7 @@ src/
 scripts/           setup_can.sh, can_selftest.sh, install_services.sh
 systemd/           service files for start at boot
 config/            lines to add to config.txt
-docs/              hardware wiring, troubleshooting, GitHub guide
+docs/              hardware wiring, troubleshooting
 tests/             tests that run without hardware
 ```
 
