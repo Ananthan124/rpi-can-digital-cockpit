@@ -13,4 +13,4 @@ dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12
 
 # Only if you use the optional TFT on the second SPI bus (src/tft_hello.py).
 # Keep it at 1cs: the 3cs version would grab GPIO17, which the LED / DHT22 use.
-#dtoverlay=spi1-1cs
+#dtoverlay=spi1-1cs.
