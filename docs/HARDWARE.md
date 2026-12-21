@@ -80,7 +80,7 @@ The MCP2515 owns SPI0 chip select CE0, so the TFT goes on the Pi's **second SPI 
 | A0 / DC / RS | GPIO25 (pin 22) |
 | RESET | GPIO24 (pin 18) |
 
-Run `python3 src/tft_hello.py`. This is a display demo only, the dashboard still uses the LCD. Use it on node B. If you put it on node A, GPIO24 clashes with the HC-SR04 echo pin, so move the TFT reset to another free GPIO.
+Run `python3 src/tft_hello.py`. This is a display demo only, the dashboard still uses the LCD to show the data. Use it on node B. If you put it on node A, GPIO24 clashes with the HC-SR04 echo pin, so move the TFT reset to another free GPIO.
 
 ## Pin map at a glance
 
