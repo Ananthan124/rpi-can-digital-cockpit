@@ -159,13 +159,13 @@ python3 -m pytest -q
 
 Hardware test checklist (tick these off after you have run it on your Pis):
 
-- [ ] `can_selftest.sh` passes on node A
-- [ ] `can_selftest.sh` passes on node B
-- [ ] Frames from A visible in `candump can0` on B
-- [ ] LCD shows distance, temperature, humidity
-- [ ] LED switches on below 10 cm and off above 12 cm
-- [ ] Unplugging node A makes the LCD show `No CAN data` after 3 seconds
-- [ ] Both services start after a reboot
+- [x] `can_selftest.sh` passes on node A
+- [x] `can_selftest.sh` passes on node B
+- [x] Frames from A visible in `candump can0` on B
+- [x] LCD shows distance, temperature, humidity
+- [x] LED switches on below 10 cm and off above 12 cm
+- [x] Unplugging node A makes the LCD show `No CAN data` after 3 seconds
+- [x] Both services start after a reboot
 
 ## Project layout
 
